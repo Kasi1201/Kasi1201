@@ -1,3 +1,13 @@
+![Kasipathi Tripurana — 3D AI systems profile](./assets/profile-hero.svg)
+
+<div align="center">
+
+### Explore the system map below
+
+</div>
+
+![Kasi1201 skill constellation — AI, full-stack, digital twins, edge AI and quantum-safe security](./assets/skill-constellation.svg)
+
 <div align="center">
 
 # Kasipathi Tripurana

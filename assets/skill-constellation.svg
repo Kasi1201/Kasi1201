@@ -1,0 +1,68 @@
+<svg width="1400" height="760" viewBox="0 0 1400 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="b" x1="0" y1="0" x2="1400" y2="760"><stop stop-color="#08111F"/><stop offset="1" stop-color="#1B1235"/></linearGradient>
+ <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
+ <linearGradient id="v" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E9D5FF"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+ <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A7F3D0"/><stop offset="1" stop-color="#059669"/></linearGradient>
+ <filter id="g"><feGaussianBlur stdDeviation="8" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <filter id="s"><feGaussianBlur stdDeviation="25"/></filter>
+</defs>
+<rect width="1400" height="760" rx="30" fill="url(#b)"/>
+<ellipse cx="300" cy="150" rx="260" ry="180" fill="#06B6D4" fill-opacity=".13" filter="url(#s)"/>
+<ellipse cx="1120" cy="600" rx="320" ry="200" fill="#8B5CF6" fill-opacity=".14" filter="url(#s)"/>
+<text x="70" y="70" fill="white" font-family="Arial, sans-serif" font-size="25" font-weight="800">SKILL CONSTELLATION</text>
+<text x="70" y="102" fill="#94A3B8" font-family="Arial, sans-serif" font-size="15">A visual map of the systems I build and the frontiers I am exploring</text>
+
+<g stroke="#94A3B8" stroke-opacity=".22" stroke-width="2">
+ <path d="M700 385L285 210"/><path d="M700 385L1120 190"/><path d="M700 385L280 565"/><path d="M700 385L1120 570"/>
+ <path d="M700 385L700 155"/><path d="M700 385L700 650"/>
+</g>
+
+<g filter="url(#g)">
+ <circle cx="700" cy="385" r="120" fill="#101C35" stroke="url(#c)" stroke-width="3"/>
+ <circle cx="700" cy="385" r="93" fill="#67E8F9" fill-opacity=".07" stroke="#67E8F9" stroke-opacity=".28"/>
+ <text x="700" y="373" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="25" font-weight="800">KASI1201</text>
+ <text x="700" y="402" text-anchor="middle" fill="#67E8F9" font-family="Arial, sans-serif" font-size="14" letter-spacing="2">AI SYSTEMS BUILDER</text>
+</g>
+
+<g transform="translate(80 145)">
+ <rect width="410" height="135" rx="22" fill="#0B1629" fill-opacity=".82" stroke="#67E8F9" stroke-opacity=".55"/>
+ <circle cx="35" cy="35" r="13" fill="#67E8F9" fill-opacity=".25" stroke="#67E8F9"/>
+ <text x="65" y="42" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">AI ENGINEERING</text>
+ <text x="25" y="78" fill="#BAE6FD" font-family="Arial, sans-serif" font-size="14">Agents · RAG · LLM workflows</text>
+ <text x="25" y="103" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">Provider abstraction · evaluation · guardrails</text>
+</g>
+
+<g transform="translate(910 125)">
+ <rect width="410" height="135" rx="22" fill="#0B1629" fill-opacity=".82" stroke="#C084FC" stroke-opacity=".55"/>
+ <circle cx="35" cy="35" r="13" fill="#C084FC" fill-opacity=".25" stroke="#C084FC"/>
+ <text x="65" y="42" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">FULL-STACK SYSTEMS</text>
+ <text x="25" y="78" fill="#E9D5FF" font-family="Arial, sans-serif" font-size="14">Next.js · TypeScript · Python</text>
+ <text x="25" y="103" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">FastAPI · Prisma · Supabase · Docker</text>
+</g>
+
+<g transform="translate(70 500)">
+ <rect width="430" height="135" rx="22" fill="#0B1629" fill-opacity=".82" stroke="#6EE7B7" stroke-opacity=".55"/>
+ <circle cx="35" cy="35" r="13" fill="#6EE7B7" fill-opacity=".25" stroke="#6EE7B7"/>
+ <text x="65" y="42" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">INTELLIGENT WORLDS</text>
+ <text x="25" y="78" fill="#A7F3D0" font-family="Arial, sans-serif" font-size="14">Digital twins · UAV intelligence</text>
+ <text x="25" y="103" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">Geospatial systems · simulation · visualization</text>
+</g>
+
+<g transform="translate(900 505)">
+ <rect width="440" height="135" rx="22" fill="#0B1629" fill-opacity=".82" stroke="#FDE68A" stroke-opacity=".55"/>
+ <circle cx="35" cy="35" r="13" fill="#FDE68A" fill-opacity=".25" stroke="#FDE68A"/>
+ <text x="65" y="42" fill="white" font-family="Arial, sans-serif" font-size="19" font-weight="700">EMERGING FRONTIERS</text>
+ <text x="25" y="78" fill="#FEF3C7" font-family="Arial, sans-serif" font-size="14">Edge AI · AI fusion · quantum-safe security</text>
+ <text x="25" y="103" fill="#94A3B8" font-family="Arial, sans-serif" font-size="13">Learning post-quantum cryptography responsibly</text>
+</g>
+
+<g transform="translate(480 130)">
+ <rect width="440" height="62" rx="31" fill="#111D33" stroke="#334155"/>
+ <text x="220" y="39" text-anchor="middle" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">Python · Java · JavaScript · SQL · Git · GitHub</text>
+</g>
+<g transform="translate(480 647)">
+ <rect width="440" height="62" rx="31" fill="#111D33" stroke="#334155"/>
+ <text x="220" y="39" text-anchor="middle" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="14">OpenCV · MediaPipe · PostgreSQL · MongoDB · Vercel</text>
+</g>
+</svg>

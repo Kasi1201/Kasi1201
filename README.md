@@ -248,3 +248,21 @@ Accessible and testable experience
 ```
 
 This is how I connect frontend craft with AI and backend engineering: the interface makes complex systems understandable to real users.
+
+
+## Emerging technology map
+
+These are active learning and exploration areas, clearly separated from my production-oriented project skills:
+
+| Domain | Focus |
+|---|---|
+| Digital twins | Modeling real-world assets, state synchronization, simulation, telemetry, and operational visualization |
+| Edge AI | Running inference closer to sensors and users, latency-aware design, efficient models, and offline-capable workflows |
+| AI fusion | Combining language models, retrieval, structured data, computer vision, agent tools, and domain rules into one decision system |
+| Post-quantum cryptography | Learning quantum-resistant primitives, migration thinking, key-management implications, and cryptographic agility |
+| Geospatial intelligence | UAV asset systems, mission context, spatial data, aerial evidence, and map-centered decisions |
+| Computer vision | OpenCV, MediaPipe, gesture interaction, landmark processing, and real-time visual feedback |
+| Intelligent agents | Tool orchestration, provider abstraction, planning, guardrails, memory, and observable execution |
+| 3D product interfaces | Glassmorphism, depth, spatial hierarchy, motion, interactive dashboards, and visual system design |
+
+I label emerging areas as learning and exploration so the profile stays ambitious while remaining technically honest.

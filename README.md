@@ -205,3 +205,36 @@ If a project here is interesting, I would be happy to explain the product decisi
 **Build with purpose · Explain the system · Improve continuously**
 
 </div>
+
+
+## Visual product design
+
+I also build interfaces that feel like products, not only demos:
+
+- 3D-inspired hero sections and interactive presentation
+- Glassmorphism dashboards with layered surfaces
+- Responsive card systems and visual hierarchy
+- Gradient lighting, depth, hover states, and motion
+- Data-rich interfaces that remain readable
+- User flows designed around clarity and action
+- Accessible states, responsive layouts, and reduced-motion awareness
+
+My preferred visual direction is a dark, modern interface with glass surfaces, cyan/violet accents, soft depth, and purposeful motion. The visual system always supports the product decision: a ranking card should clarify evidence, a dashboard should clarify status, and a project page should clarify value.
+
+## Product UI principles
+
+```text
+Problem clarity
+     ↓
+Information hierarchy
+     ↓
+Interaction model
+     ↓
+Visual system
+     ↓
+Responsive implementation
+     ↓
+Accessible and testable experience
+```
+
+This is how I connect frontend craft with AI and backend engineering: the interface makes complex systems understandable to real users.
